@@ -1,0 +1,1279 @@
+{
+ "captured": "2026-12-14T11:17:08.271Z",
+ "note": "highlightCss 是 CSS 像素（视口 1280×720）；图片是 2 倍像素 2560×1440",
+ "items": [
+  {
+   "id": "code-head",
+   "page": "code",
+   "url": "https://code.claude.com/docs/en/artifacts",
+   "title": "Share session output as artifacts - Claude Code Docs",
+   "file": "code-head.jpg",
+   "kind": "head",
+   "size": [
+    2560,
+    1440
+   ]
+  },
+  {
+   "id": "c01",
+   "page": "code",
+   "url": "https://code.claude.com/docs/en/artifacts",
+   "title": "Share session output as artifacts - Claude Code Docs",
+   "quote": "a live, interactive web page that Claude Code publishes…to a private URL on claude.ai",
+   "refs": [
+    1,
+    9
+   ],
+   "match": "a live, interactive web page that Claude Code publishes from your session to a private URL on claude.ai",
+   "context": "Artifacts are available on Pro, Max, Ultra, Team, and Enterprise plans and require a session signed in with /login. See Availability for the full set of requirements.\nAn artifact is a live, interactive web page that Claude Code publishes from your session to a private URL on claude.ai. You open it in a browser, and it updates in place as the session continues. Share it from the page header when yo",
+   "file": "c01.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     465,
+     288,
+     414,
+     20
+    ],
+    [
+     363,
+     316,
+     349,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "c08",
+   "page": "code",
+   "url": "https://code.claude.com/docs/en/artifacts",
+   "title": "Share session output as artifacts - Claude Code Docs",
+   "quote": "An artifact is a single HTML page",
+   "refs": [
+    8
+   ],
+   "match": "An artifact is a single HTML page",
+   "context": "Artifacts are available on Pro, Max, Ultra, Team, and Enterprise plans and require a session signed in with /login. See Availability for the full set of requirements.\nAn artifact is a live, interactive web page that Claude Code publishes from your session to a private URL on claude.ai. You open it in a browser, and it updates in place as the session continues. Share it from the page header when yo",
+   "file": "c08.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     363,
+     288,
+     245,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "c03",
+   "page": "code",
+   "url": "https://code.claude.com/docs/en/artifacts",
+   "title": "Share session output as artifacts - Claude Code Docs",
+   "quote": "Claude may publish an artifact on its own when the output suits a page",
+   "refs": [
+    3,
+    10
+   ],
+   "match": "Claude may publish an artifact on its own when the output suits a page",
+   "context": "Artifacts are available on Pro, Max, Ultra, Team, and Enterprise plans and require a session signed in with /login. See Availability for the full set of requirements.\nAn artifact is a live, interactive web page that Claude Code publishes from your session to a private URL on claude.ai. You open it in a browser, and it updates in place as the session continues. Share it from the page header when yo",
+   "file": "c03.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     363,
+     288,
+     488,
+     20
+    ],
+    [
+     363,
+     316,
+     36,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "c11",
+   "page": "code",
+   "url": "https://code.claude.com/docs/en/artifacts",
+   "title": "Share session output as artifacts - Claude Code Docs",
+   "quote": "Claude publishes again to the same URL",
+   "refs": [
+    11
+   ],
+   "match": "Claude publishes again to the same URL",
+   "context": "Artifacts are available on Pro, Max, Ultra, Team, and Enterprise plans and require a session signed in with /login. See Availability for the full set of requirements.\nAn artifact is a live, interactive web page that Claude Code publishes from your session to a private URL on claude.ai. You open it in a browser, and it updates in place as the session continues. Share it from the page header when yo",
+   "file": "c11.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     489,
+     288,
+     300,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "c12",
+   "page": "code",
+   "url": "https://code.claude.com/docs/en/artifacts",
+   "title": "Share session output as artifacts - Claude Code Docs",
+   "quote": "An editor publishes new versions",
+   "refs": [
+    12
+   ],
+   "match": "An editor publishes new versions",
+   "context": "Artifacts are available on Pro, Max, Ultra, Team, and Enterprise plans and require a session signed in with /login. See Availability for the full set of requirements.\nAn artifact is a live, interactive web page that Claude Code publishes from your session to a private URL on claude.ai. You open it in a browser, and it updates in place as the session continues. Share it from the page header when yo",
+   "file": "c12.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     363,
+     288,
+     248,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "c13",
+   "page": "code",
+   "url": "https://code.claude.com/docs/en/artifacts",
+   "title": "Share session output as artifacts - Claude Code Docs",
+   "quote": "Claude Code refuses a publish built on that copy",
+   "refs": [
+    13
+   ],
+   "match": "Claude Code refuses a publish built on that copy",
+   "context": "Artifacts are available on Pro, Max, Ultra, Team, and Enterprise plans and require a session signed in with /login. See Availability for the full set of requirements.\nAn artifact is a live, interactive web page that Claude Code publishes from your session to a private URL on claude.ai. You open it in a browser, and it updates in place as the session continues. Share it from the page header when yo",
+   "file": "c13.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     363,
+     288,
+     363,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "c17",
+   "page": "code",
+   "url": "https://code.claude.com/docs/en/artifacts",
+   "title": "Share session output as artifacts - Claude Code Docs",
+   "quote": "Public sharing is off by default on Team and Enterprise plans",
+   "refs": [
+    17
+   ],
+   "match": "Public sharing is off by default on Team and Enterprise plans",
+   "context": "Artifacts are available on Pro, Max, Ultra, Team, and Enterprise plans and require a session signed in with /login. See Availability for the full set of requirements.\nAn artifact is a live, interactive web page that Claude Code publishes from your session to a private URL on claude.ai. You open it in a browser, and it updates in place as the session continues. Share it from the page header when yo",
+   "file": "c17.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     363,
+     288,
+     449,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "c26",
+   "page": "code",
+   "url": "https://code.claude.com/docs/en/artifacts",
+   "title": "Share session output as artifacts - Claude Code Docs",
+   "quote": "When Claude Code asks before publishing",
+   "refs": [
+    26
+   ],
+   "match": "When Claude Code asks before publishing",
+   "context": "When Claude Code asks before publishing",
+   "file": "c26.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     1000,
+     279,
+     207,
+     18
+    ],
+    [
+     1207,
+     279,
+     3,
+     18
+    ],
+    [
+     1000,
+     303,
+     68,
+     18
+    ]
+   ]
+  },
+  {
+   "id": "c27",
+   "page": "code",
+   "url": "https://code.claude.com/docs/en/artifacts",
+   "title": "Share session output as artifacts - Claude Code Docs",
+   "quote": "Asks at least once per conversation before changing it",
+   "refs": [
+    27
+   ],
+   "match": "Asks at least once per conversation before changing it",
+   "context": "Asks at least once per conversation before changing it, and before each reply to a comment on it",
+   "file": "c27.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     640,
+     288,
+     233,
+     18
+    ],
+    [
+     640,
+     308,
+     119,
+     18
+    ]
+   ]
+  },
+  {
+   "id": "c28",
+   "page": "code",
+   "url": "https://code.claude.com/docs/en/artifacts",
+   "title": "Share session output as artifacts - Claude Code Docs",
+   "quote": "Asks before that publish",
+   "refs": [
+    28
+   ],
+   "match": "Asks before that publish",
+   "context": "Asks before that publish",
+   "file": "c28.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     640,
+     288,
+     160,
+     18
+    ]
+   ]
+  },
+  {
+   "id": "c29",
+   "page": "code",
+   "url": "https://code.claude.com/docs/en/artifacts",
+   "title": "Share session output as artifacts - Claude Code Docs",
+   "quote": "Outside bypassPermissions mode",
+   "refs": [
+    29
+   ],
+   "match": "Outside bypassPermissions mode",
+   "context": "Artifacts are available on Pro, Max, Ultra, Team, and Enterprise plans and require a session signed in with /login. See Availability for the full set of requirements.\nAn artifact is a live, interactive web page that Claude Code publishes from your session to a private URL on claude.ai. You open it in a browser, and it updates in place as the session continues. Share it from the page header when yo",
+   "file": "c29.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     363,
+     288,
+     64,
+     20
+    ],
+    [
+     427,
+     289,
+     160,
+     20
+    ],
+    [
+     435,
+     291,
+     144,
+     16
+    ],
+    [
+     587,
+     288,
+     45,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "c38",
+   "page": "code",
+   "url": "https://code.claude.com/docs/en/artifacts",
+   "title": "Share session output as artifacts - Claude Code Docs",
+   "quote": "one self-contained page with no backend",
+   "refs": [
+    38
+   ],
+   "match": "one self-contained page with no backend",
+   "context": "Artifacts are available on Pro, Max, Ultra, Team, and Enterprise plans and require a session signed in with /login. See Availability for the full set of requirements.\nAn artifact is a live, interactive web page that Claude Code publishes from your session to a private URL on claude.ai. You open it in a browser, and it updates in place as the session continues. Share it from the page header when yo",
+   "file": "c38.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     601,
+     288,
+     240,
+     20
+    ],
+    [
+     363,
+     316,
+     65,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "c39",
+   "page": "code",
+   "url": "https://code.claude.com/docs/en/artifacts",
+   "title": "Share session output as artifacts - Claude Code Docs",
+   "quote": "can load typefaces from Google Fonts",
+   "refs": [
+    39
+   ],
+   "match": "can load typefaces from Google Fonts",
+   "context": "The page can load typefaces from Google Fonts. It can load scripts from six public CDN hosts: cdnjs, Tailwind, jQuery, unpkg, Plotly, and selected paths on jsDelivr such as /npm/.",
+   "file": "c39.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     587,
+     288,
+     249,
+     18
+    ]
+   ]
+  },
+  {
+   "id": "share-head",
+   "page": "share",
+   "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+   "title": "Share artifacts | Claude Help Center",
+   "file": "share-head.jpg",
+   "kind": "head",
+   "size": [
+    2560,
+    1440
+   ]
+  },
+  {
+   "id": "s02",
+   "page": "share",
+   "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+   "title": "Share artifacts | Claude Help Center",
+   "quote": "Artifacts start private to you. Nothing is shared until you share it.",
+   "refs": [
+    2
+   ],
+   "match": "Artifacts start private to you. Nothing is shared until you share it.",
+   "context": "Artifacts start private to you. Nothing is shared until you share it.",
+   "file": "s02.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     324,
+     288,
+     453,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "s04",
+   "page": "share",
+   "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+   "title": "Share artifacts | Claude Help Center",
+   "quote": "Open the artifact and click",
+   "refs": [
+    4,
+    25
+   ],
+   "match": "Open the artifact and click",
+   "context": "Open the artifact and click \"Share.\"",
+   "file": "s04.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     348,
+     288,
+     187,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "s14",
+   "page": "share",
+   "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+   "title": "Share artifacts | Claude Help Center",
+   "quote": "\"Only you\" or \"Anyone with the link.\"",
+   "refs": [
+    14
+   ],
+   "match": "\"Only you\" or \"Anyone with the link.\"",
+   "context": "Pro, Max, and Ultra plans: \"Only you\" or \"Anyone with the link.\" To give specific people access, invite them by email.",
+   "file": "s14.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     537,
+     288,
+     253,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "s15",
+   "page": "share",
+   "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+   "title": "Share artifacts | Claude Help Center",
+   "quote": "Available in beta on Pro, Max, Ultra, Team, and Enterprise plans",
+   "refs": [
+    15
+   ],
+   "match": "Available in beta on Pro, Max, Ultra, Team, and Enterprise plans",
+   "context": "Available in beta on Pro, Max, Ultra, Team, and Enterprise plans.",
+   "file": "s15.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     345,
+     288,
+     437,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "s16",
+   "page": "share",
+   "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+   "title": "Share artifacts | Claude Help Center",
+   "quote": "Anyone at [your organization",
+   "refs": [
+    16
+   ],
+   "match": "Anyone at [your organization",
+   "context": "Team and Enterprise plans: \"Only people invited,\" \"Anyone at [your organization's name],\" or \"Anyone with the link.\" \"Only you\" shows when you haven't added anyone. \"Anyone with the link\" is available only when External sharing is on or an Owner has allowed that artifact individually. If it's grayed out, ask an Owner or Primary Owner. If your organization has a HIPAA-ready configuration, Owners an",
+   "file": "s16.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     708,
+     288,
+     203,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "s18",
+   "page": "share",
+   "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+   "title": "Share artifacts | Claude Help Center",
+   "quote": "Everything in Commenter, plus make changes",
+   "refs": [
+    18
+   ],
+   "match": "Everything in Commenter, plus make changes",
+   "context": "Everything in Commenter, plus make changes.",
+   "file": "s18.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     510,
+     288,
+     89,
+     18
+    ],
+    [
+     599,
+     288,
+     82,
+     18
+    ],
+    [
+     599,
+     288,
+     82,
+     18
+    ],
+    [
+     682,
+     288,
+     131,
+     18
+    ]
+   ]
+  },
+  {
+   "id": "s19",
+   "page": "share",
+   "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+   "title": "Share artifacts | Claude Help Center",
+   "quote": "anyone who can edit the artifact can also invite people",
+   "refs": [
+    19
+   ],
+   "match": "anyone who can edit the artifact can also invite people",
+   "context": "Who can invite: The artifact's owner. On Team and Enterprise plans, anyone who can edit the artifact can also invite people, including people invited from outside your organization. The owner is notified when someone else invites a person or changes an invited person's access.",
+   "file": "s19.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     827,
+     288,
+     148,
+     19
+    ],
+    [
+     348,
+     311,
+     233,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "s20",
+   "page": "share",
+   "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+   "title": "Share artifacts | Claude Help Center",
+   "quote": "You can't change sharing settings in Claude for iOS or Claude for Android",
+   "refs": [
+    20
+   ],
+   "match": "You can't change sharing settings in Claude for iOS or Claude for Android",
+   "context": "Note: You can't change sharing settings in Claude for iOS or Claude for Android. Use Claude on the web or Claude Desktop.",
+   "file": "s20.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     389,
+     288,
+     509,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "what-head",
+   "page": "what",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+   "title": "What are artifacts and how do I use them? | Claude Help Center",
+   "file": "what-head.jpg",
+   "kind": "head",
+   "size": [
+    2560,
+    1440
+   ]
+  },
+  {
+   "id": "w05",
+   "page": "what",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+   "title": "What are artifacts and how do I use them? | Claude Help Center",
+   "quote": "anything Claude makes for you that you'd put in front of someone",
+   "refs": [
+    5
+   ],
+   "match": "anything Claude makes for you that you'd put in front of someone",
+   "context": "An artifact is anything Claude makes for you that you'd put in front of someone: a design, a deck, a document, a dashboard, or a small interactive tool. It opens beside your conversation, and you can edit it, come back to it, and share it with others. Ask for one in any conversation with Claude, including in Claude Code, or start from a template in the “Artifacts” tab. ",
+   "file": "w05.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     421,
+     288,
+     459,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "w06",
+   "page": "what",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+   "title": "What are artifacts and how do I use them? | Claude Help Center",
+   "quote": "a design, a deck, a document, a dashboard, or a small interactive tool",
+   "refs": [
+    6
+   ],
+   "match": "a design, a deck, a document, a dashboard, or a small interactive tool",
+   "context": "An artifact is anything Claude makes for you that you'd put in front of someone: a design, a deck, a document, a dashboard, or a small interactive tool. It opens beside your conversation, and you can edit it, come back to it, and share it with others. Ask for one in any conversation with Claude, including in Claude Code, or start from a template in the “Artifacts” tab. ",
+   "file": "w06.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     886,
+     288,
+     76,
+     19
+    ],
+    [
+     324,
+     311,
+     401,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "w07",
+   "page": "what",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+   "title": "What are artifacts and how do I use them? | Claude Help Center",
+   "quote": "It opens beside your conversation",
+   "refs": [
+    7
+   ],
+   "match": "It opens beside your conversation",
+   "context": "An artifact is anything Claude makes for you that you'd put in front of someone: a design, a deck, a document, a dashboard, or a small interactive tool. It opens beside your conversation, and you can edit it, come back to it, and share it with others. Ask for one in any conversation with Claude, including in Claude Code, or start from a template in the “Artifacts” tab. ",
+   "file": "w07.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     732,
+     288,
+     237,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "w23",
+   "page": "what",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+   "title": "What are artifacts and how do I use them? | Claude Help Center",
+   "quote": "Legacy artifacts are artifacts made in a chat before September 16, 2026",
+   "refs": [
+    23
+   ],
+   "match": "Legacy artifacts are artifacts made in a chat before September 16, 2026",
+   "context": "Note: Legacy artifacts are artifacts made in a chat before September 16, 2026. They keep working, and you can still publish and share them, but you can't make new ones.",
+   "file": "w23.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     389,
+     288,
+     497,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "w24",
+   "page": "what",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+   "title": "What are artifacts and how do I use them? | Claude Help Center",
+   "quote": "They keep working, and you can still publish and share them",
+   "refs": [
+    24
+   ],
+   "match": "They keep working, and you can still publish and share them",
+   "context": "Note: Legacy artifacts are artifacts made in a chat before September 16, 2026. They keep working, and you can still publish and share them, but you can't make new ones.",
+   "file": "w24.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     892,
+     288,
+     38,
+     19
+    ],
+    [
+     345,
+     311,
+     380,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "w30",
+   "page": "what",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+   "title": "What are artifacts and how do I use them? | Claude Help Center",
+   "quote": "No API keys are required",
+   "refs": [
+    30
+   ],
+   "match": "No API keys are required",
+   "context": "No API keys are required, and there's no cost to you. Whether your artifact helps 10 people or 10,000, sharing is free, and usage counts against each person's own plan limits rather than yours. On Team and Enterprise plans, people in your organization can use what you share without adding cost for you.",
+   "file": "w30.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     324,
+     288,
+     174,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "w31",
+   "page": "what",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+   "title": "What are artifacts and how do I use them? | Claude Help Center",
+   "quote": "usage counts against each person's own plan limits rather than yours",
+   "refs": [
+    31
+   ],
+   "match": "usage counts against each person's own plan limits rather than yours",
+   "context": "No API keys are required, and there's no cost to you. Whether your artifact helps 10 people or 10,000, sharing is free, and usage counts against each person's own plan limits rather than yours. On Team and Enterprise plans, people in your organization can use what you share without adding cost for you.",
+   "file": "w31.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     529,
+     288,
+     441,
+     19
+    ],
+    [
+     324,
+     312,
+     39,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "w32",
+   "page": "what",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+   "title": "What are artifacts and how do I use them? | Claude Help Center",
+   "quote": "tools like Asana, Google Calendar, and Slack",
+   "refs": [
+    32
+   ],
+   "match": "tools like Asana, Google Calendar, and Slack",
+   "context": "Artifacts can connect to the apps you've connected to Claude, so they can read from and write to tools like Asana, Google Calendar, and Slack. They can also connect to any custom connectors you've set up.",
+   "file": "w32.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     382,
+     288,
+     307,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "w33",
+   "page": "what",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+   "title": "What are artifacts and how do I use them? | Claude Help Center",
+   "quote": "Everyone connects their own apps",
+   "refs": [
+    33
+   ],
+   "match": "Everyone connects their own apps",
+   "context": "Important: Everyone connects their own apps, even when using a shared or published artifact. The exception is live sharing, which shows results from the connection of the editor who shared it. On Team and Enterprise plans, an owner can turn this off for your whole organization. Learn more in the Artifacts admin guide for Team and Enterprise plans.",
+   "file": "w33.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     427,
+     288,
+     243,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "w34",
+   "page": "what",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+   "title": "What are artifacts and how do I use them? | Claude Help Center",
+   "quote": "The exception is live sharing",
+   "refs": [
+    34
+   ],
+   "match": "The exception is live sharing",
+   "context": "Important: Everyone connects their own apps, even when using a shared or published artifact. The exception is live sharing, which shows results from the connection of the editor who shared it. On Team and Enterprise plans, an owner can turn this off for your whole organization. Learn more in the Artifacts admin guide for Team and Enterprise plans.",
+   "file": "w34.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     404,
+     288,
+     196,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "w35",
+   "page": "what",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+   "title": "What are artifacts and how do I use them? | Claude Help Center",
+   "quote": "Shared storage",
+   "refs": [
+    35
+   ],
+   "match": "Shared storage",
+   "context": "Shared storage: Everyone sees and works with the same data. In a game leaderboard, everyone sees the same scores.",
+   "file": "w35.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     348,
+     288,
+     112,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "w36",
+   "page": "what",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+   "title": "What are artifacts and how do I use them? | Claude Help Center",
+   "quote": "In a journal artifact, other people don't see yours, but the owner or an Editor could change the artifact to read what you've saved",
+   "refs": [
+    36
+   ],
+   "match": "In a journal artifact, other people don't see yours, but the owner or an Editor could change the artifact to read what you've saved",
+   "context": "Personal storage: Everyone's entries are kept separate. In a journal artifact, other people don't see yours, but the owner or an Editor could change the artifact to read what you've saved.",
+   "file": "w36.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     741,
+     288,
+     231,
+     19
+    ],
+    [
+     348,
+     311,
+     622,
+     19
+    ],
+    [
+     348,
+     334,
+     41,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "w36b",
+   "page": "what",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+   "title": "What are artifacts and how do I use them? | Claude Help Center",
+   "quote": "In a game leaderboard, everyone sees the same scores",
+   "refs": [
+    36
+   ],
+   "match": "In a game leaderboard, everyone sees the same scores",
+   "context": "Shared storage: Everyone sees and works with the same data. In a game leaderboard, everyone sees the same scores.",
+   "file": "w36b.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     789,
+     288,
+     162,
+     19
+    ],
+    [
+     348,
+     311,
+     220,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "w37",
+   "page": "what",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+   "title": "What are artifacts and how do I use them? | Claude Help Center",
+   "quote": "up to 100 MB of data and 25,000 documents",
+   "refs": [
+    37
+   ],
+   "match": "up to 100 MB of data and 25,000 documents",
+   "context": "Storage limits: By default, an artifact can store up to 100 MB of data and 25,000 documents (saved records), whichever it reaches first.",
+   "file": "w37.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     656,
+     288,
+     306,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "news-head",
+   "page": "news",
+   "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+   "title": "Introducing Claude 3.5 Sonnet \\ Anthropic",
+   "file": "news-head.jpg",
+   "kind": "head",
+   "size": [
+    2560,
+    1440
+   ]
+  },
+  {
+   "id": "n21a",
+   "page": "news",
+   "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+   "title": "Introducing Claude 3.5 Sonnet \\ Anthropic",
+   "quote": "Jun 21, 2024",
+   "refs": [
+    21
+   ],
+   "match": "Jun 21, 2024",
+   "context": "Jun 21, 2024",
+   "file": "n21a.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     1027,
+     288,
+     76,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "n21b",
+   "page": "news",
+   "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+   "title": "Introducing Claude 3.5 Sonnet \\ Anthropic",
+   "quote": "Today, we're also introducing Artifacts on Claude.ai",
+   "refs": [
+    21
+   ],
+   "match": "Today, we're also introducing Artifacts on Claude.ai",
+   "context": "Today, we’re also introducing Artifacts on Claude.ai, a new feature that expands how users can interact with Claude. When a user asks Claude to generate content like code snippets, text documents, or website designs, these Artifacts appear in a dedicated window alongside their conversation. This creates a dynamic workspace where they can see, edit, and build upon Claude’s creations in real-time, s",
+   "file": "n21b.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     364,
+     288,
+     396,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "n22",
+   "page": "news",
+   "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+   "title": "Introducing Claude 3.5 Sonnet \\ Anthropic",
+   "quote": "dedicated window alongside their conversation",
+   "refs": [
+    22
+   ],
+   "match": "dedicated window alongside their conversation",
+   "context": "Today, we’re also introducing Artifacts on Claude.ai, a new feature that expands how users can interact with Claude. When a user asks Claude to generate content like code snippets, text documents, or website designs, these Artifacts appear in a dedicated window alongside their conversation. This creates a dynamic workspace where they can see, edit, and build upon Claude’s creations in real-time, s",
+   "file": "n22.jpg",
+   "size": [
+    2560,
+    1440
+   ],
+   "cssViewport": [
+    1280,
+    720
+   ],
+   "highlightCss": [
+    [
+     636,
+     288,
+     261,
+     20
+    ],
+    [
+     364,
+     314,
+     101,
+     20
+    ]
+   ]
+  }
+ ]
+}

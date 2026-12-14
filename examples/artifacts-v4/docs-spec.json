@@ -1,0 +1,318 @@
+{
+ "_说明": "capture-docs.mjs 的输入。pages：键 → 公开文档链接；quotes：[id, 页面键, 原句（… 表示中间可省略）, 对应逐字稿核验记录编号]。原句要和网页一字不差（引号、撇号可以是直的）。",
+ "pages": {
+  "code": "https://code.claude.com/docs/en/artifacts",
+  "share": "https://support.claude.com/en/articles/9547008-share-artifacts",
+  "what": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+  "news": "https://www.anthropic.com/news/claude-3-5-sonnet"
+ },
+ "quotes": [
+  [
+   "c01",
+   "code",
+   "a live, interactive web page that Claude Code publishes…to a private URL on claude.ai",
+   [
+    1,
+    9
+   ]
+  ],
+  [
+   "c08",
+   "code",
+   "An artifact is a single HTML page",
+   [
+    8
+   ]
+  ],
+  [
+   "c03",
+   "code",
+   "Claude may publish an artifact on its own when the output suits a page",
+   [
+    3,
+    10
+   ]
+  ],
+  [
+   "c11",
+   "code",
+   "Claude publishes again to the same URL",
+   [
+    11
+   ]
+  ],
+  [
+   "c12",
+   "code",
+   "An editor publishes new versions",
+   [
+    12
+   ]
+  ],
+  [
+   "c13",
+   "code",
+   "Claude Code refuses a publish built on that copy",
+   [
+    13
+   ]
+  ],
+  [
+   "c17",
+   "code",
+   "Public sharing is off by default on Team and Enterprise plans",
+   [
+    17
+   ]
+  ],
+  [
+   "c26",
+   "code",
+   "When Claude Code asks before publishing",
+   [
+    26
+   ]
+  ],
+  [
+   "c27",
+   "code",
+   "Asks at least once per conversation before changing it",
+   [
+    27
+   ]
+  ],
+  [
+   "c28",
+   "code",
+   "Asks before that publish",
+   [
+    28
+   ]
+  ],
+  [
+   "c29",
+   "code",
+   "Outside bypassPermissions mode",
+   [
+    29
+   ]
+  ],
+  [
+   "c38",
+   "code",
+   "one self-contained page with no backend",
+   [
+    38
+   ]
+  ],
+  [
+   "c39",
+   "code",
+   "can load typefaces from Google Fonts",
+   [
+    39
+   ]
+  ],
+  [
+   "s02",
+   "share",
+   "Artifacts start private to you. Nothing is shared until you share it.",
+   [
+    2
+   ]
+  ],
+  [
+   "s04",
+   "share",
+   "Open the artifact and click",
+   [
+    4,
+    25
+   ]
+  ],
+  [
+   "s14",
+   "share",
+   "\"Only you\" or \"Anyone with the link.\"",
+   [
+    14
+   ]
+  ],
+  [
+   "s15",
+   "share",
+   "Available in beta on Pro, Max, Ultra, Team, and Enterprise plans",
+   [
+    15
+   ]
+  ],
+  [
+   "s16",
+   "share",
+   "Anyone at [your organization",
+   [
+    16
+   ]
+  ],
+  [
+   "s18",
+   "share",
+   "Everything in Commenter, plus make changes",
+   [
+    18
+   ]
+  ],
+  [
+   "s19",
+   "share",
+   "anyone who can edit the artifact can also invite people",
+   [
+    19
+   ]
+  ],
+  [
+   "s20",
+   "share",
+   "You can't change sharing settings in Claude for iOS or Claude for Android",
+   [
+    20
+   ]
+  ],
+  [
+   "w05",
+   "what",
+   "anything Claude makes for you that you'd put in front of someone",
+   [
+    5
+   ]
+  ],
+  [
+   "w06",
+   "what",
+   "a design, a deck, a document, a dashboard, or a small interactive tool",
+   [
+    6
+   ]
+  ],
+  [
+   "w07",
+   "what",
+   "It opens beside your conversation",
+   [
+    7
+   ]
+  ],
+  [
+   "w23",
+   "what",
+   "Legacy artifacts are artifacts made in a chat before September 16, 2026",
+   [
+    23
+   ]
+  ],
+  [
+   "w24",
+   "what",
+   "They keep working, and you can still publish and share them",
+   [
+    24
+   ]
+  ],
+  [
+   "w30",
+   "what",
+   "No API keys are required",
+   [
+    30
+   ]
+  ],
+  [
+   "w31",
+   "what",
+   "usage counts against each person's own plan limits rather than yours",
+   [
+    31
+   ]
+  ],
+  [
+   "w32",
+   "what",
+   "tools like Asana, Google Calendar, and Slack",
+   [
+    32
+   ]
+  ],
+  [
+   "w33",
+   "what",
+   "Everyone connects their own apps",
+   [
+    33
+   ]
+  ],
+  [
+   "w34",
+   "what",
+   "The exception is live sharing",
+   [
+    34
+   ]
+  ],
+  [
+   "w35",
+   "what",
+   "Shared storage",
+   [
+    35
+   ]
+  ],
+  [
+   "w36",
+   "what",
+   "In a journal artifact, other people don't see yours, but the owner or an Editor could change the artifact to read what you've saved",
+   [
+    36
+   ]
+  ],
+  [
+   "w36b",
+   "what",
+   "In a game leaderboard, everyone sees the same scores",
+   [
+    36
+   ]
+  ],
+  [
+   "w37",
+   "what",
+   "up to 100 MB of data and 25,000 documents",
+   [
+    37
+   ]
+  ],
+  [
+   "n21a",
+   "news",
+   "Jun 21, 2024",
+   [
+    21
+   ]
+  ],
+  [
+   "n21b",
+   "news",
+   "Today, we're also introducing Artifacts on Claude.ai",
+   [
+    21
+   ]
+  ],
+  [
+   "n22",
+   "news",
+   "dedicated window alongside their conversation",
+   [
+    22
+   ]
+  ]
+ ]
+}

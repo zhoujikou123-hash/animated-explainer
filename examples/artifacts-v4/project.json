@@ -1,0 +1,15 @@
+{
+  "title": "Claude 做的网页，谁能看到？",
+  "eyebrow": "讲懂 Artifacts · 几口酱聊AI",
+  "lede": "Claude 做的网页放在 claude.ai 上，有自己的链接，一开始只有你能看。Claude 能写、能发、能改；给谁看，要你自己点分享。",
+  "aria": "动画讲解：Claude 做的网页，谁能看到？",
+  "width": 1920,
+  "height": 1080,
+  "posterT": 20.5,
+  "music": true,
+  "musicVolume": 1.77,
+  "output": "Claude 做的网页，谁能看到？",
+  "notesFile": "notes.html",
+  "sfxVolume": 2.39,
+  "voiceVolume": 1.0
+}
