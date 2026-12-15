@@ -55,7 +55,9 @@ if WRITE:
     track[hi] = np.sign(track[hi]) * (T + 0.18 * np.tanh((a[hi] - T) / 0.18))
     pcm = (track[:int(SR * total)] * 32767).astype('<i2').tobytes()
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', 'voice/narration.wav'], input=pcm, check=True)
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'voice/narration.wav', '-c:a', 'aac', '-b:a', '64k', 'voice/narration.m4a'], check=True)
+    # 2026-12-15：64k 及以下的 AAC 高频会一闪一闪地丢（birdies，听着像鸟叫）。有苹果编码器就用可变码率（约 86k，高频空洞 0.1%）；没有就用 aac 128k
+    enc = ['-c:a', 'aac_at', '-aac_at_mode', 'vbr', '-q:a', '2'] if 'aac_at' in subprocess.run(['ffmpeg', '-hide_banner', '-encoders'], capture_output=True, text=True).stdout else ['-c:a', 'aac', '-b:a', '128k']
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'voice/narration.wav', *enc, 'voice/narration.m4a'], check=True)
     b64 = base64.b64encode(open('voice/narration.m4a', 'rb').read()).decode()
     open('voice/narration.js', 'w', encoding='utf-8').write(
         '// 配音：讲述人本人声音克隆（F5-TTS，本机生成，逐句），由 fit_each.py 对齐到原字幕时间\n'
